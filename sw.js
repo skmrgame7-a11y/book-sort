@@ -1,4 +1,4 @@
-const CACHE='book-sort-v1.2.1';
+const CACHE='book-sort-v1.2.2';
 const ROOT=new URL('./',self.location.href).href;
 const FILES=['./','./index.html','./icon.png','./sound.js'];
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES.map(f=>new Request(new URL(f,ROOT),{cache:'reload'})));await self.skipWaiting()})())});
